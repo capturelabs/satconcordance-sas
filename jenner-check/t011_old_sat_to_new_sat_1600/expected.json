@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-18T23:05:00Z",
+  "_captured_run_id": "r_7c8c3d2dff2e47f5af6459f51f2e3ad1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: DATA SAToldtonewSAT1600",
+    "NOTE: Processing inline DATALINES (11 lines)",
+    "NOTE: Invalid data for OLD_SAT in line 8 1-2.",
+    "NOTE: Read 11 rows from DATALINES."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
