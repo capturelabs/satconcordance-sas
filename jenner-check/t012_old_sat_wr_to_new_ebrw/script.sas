@@ -1,0 +1,280 @@
+data SAToldWCRtonewSATEBRW;
+   infile datalines;
+   input OLD_SAT ;
+   datalines;
+1250
+260
+310
+370
+.
+.
+400
+650
+290
+NA
+NA
+15
+240
+5
+;
+
+
+%Macro old_sat_wr_to_new_ebrw(var_name,table_name,new_varname);
+	proc sql;
+	SELECT &var_name,
+       CASE &var_name
+			 WHEN . THEN .
+			
+			 WHEN 400 THEN 200
+			
+			 WHEN 410 THEN 210
+			
+			 WHEN 420 THEN 220
+			
+			 WHEN 430 THEN 230
+			
+			 WHEN 440 THEN 240
+			
+			 WHEN 450 THEN 260
+			
+			 WHEN 460 THEN 270
+			
+			 WHEN 470 THEN 280
+			
+			 WHEN 480 THEN 290
+			
+			 WHEN 490 THEN 300
+			
+			 WHEN 500 THEN 310
+			
+			 WHEN 510 THEN 310
+			
+			 WHEN 520 THEN 320
+			
+			 WHEN 530 THEN 320
+			
+			 WHEN 540 THEN 330
+			
+			 WHEN 550 THEN 330
+			
+			 WHEN 560 THEN 330
+			
+			 WHEN 570 THEN 340
+			
+			 WHEN 580 THEN 340
+			
+			 WHEN 590 THEN 350
+			
+			 WHEN 600 THEN 350
+			
+			 WHEN 610 THEN 360
+			
+			 WHEN 620 THEN 360
+			
+			 WHEN 630 THEN 360
+			
+			 WHEN 640 THEN 370
+			
+			 WHEN 650 THEN 370
+			
+			 WHEN 660 THEN 380
+			
+			 WHEN 670 THEN 380
+			
+			 WHEN 680 THEN 390
+			
+			 WHEN 690 THEN 390
+			
+			 WHEN 700 THEN 400
+			
+			 WHEN 710 THEN 400
+			
+			 WHEN 720 THEN 410
+			
+			 WHEN 730 THEN 410
+			
+			 WHEN 740 THEN 420
+			
+			 WHEN 750 THEN 420
+			
+			 WHEN 760 THEN 430
+			
+			 WHEN 770 THEN 430
+			
+			 WHEN 780 THEN 440
+			
+			 WHEN 790 THEN 440
+			
+			 WHEN 800 THEN 450
+			
+			 WHEN 810 THEN 450
+			
+			 WHEN 820 THEN 460
+			
+			 WHEN 830 THEN 460
+			
+			 WHEN 840 THEN 470
+			
+			 WHEN 850 THEN 480
+			
+			 WHEN 860 THEN 480
+			
+			 WHEN 870 THEN 490
+			
+			 WHEN 880 THEN 490
+			
+			 WHEN 890 THEN 500
+			
+			 WHEN 900 THEN 500
+			
+			 WHEN 910 THEN 510
+			
+			 WHEN 920 THEN 510
+			
+			 WHEN 930 THEN 520
+			
+			 WHEN 940 THEN 530
+			
+			 WHEN 950 THEN 530
+			
+			 WHEN 960 THEN 540
+			
+			 WHEN 970 THEN 540
+			
+			 WHEN 980 THEN 550
+			
+			 WHEN 990 THEN 550
+			
+			 WHEN 1000 THEN 560
+			
+			 WHEN 1010 THEN 560
+			
+			 WHEN 1020 THEN 570
+			
+			 WHEN 1030 THEN 570
+			
+			 WHEN 1040 THEN 580
+			
+			 WHEN 1050 THEN 580
+			
+			 WHEN 1060 THEN 590
+			
+			 WHEN 1070 THEN 590
+			
+			 WHEN 1080 THEN 600
+			
+			 WHEN 1090 THEN 600
+			
+			 WHEN 1100 THEN 610
+			
+			 WHEN 1110 THEN 610
+			
+			 WHEN 1120 THEN 620
+			
+			 WHEN 1130 THEN 620
+			
+			 WHEN 1140 THEN 630
+			
+			 WHEN 1150 THEN 630
+			
+			 WHEN 1160 THEN 640
+			
+			 WHEN 1170 THEN 640
+			
+			 WHEN 1180 THEN 650
+			
+			 WHEN 1190 THEN 650
+			
+			 WHEN 1200 THEN 650
+			
+			 WHEN 1210 THEN 660
+			
+			 WHEN 1220 THEN 660
+			
+			 WHEN 1230 THEN 670
+			
+			 WHEN 1240 THEN 670
+			
+			 WHEN 1250 THEN 680
+			
+			 WHEN 1260 THEN 680
+			
+			 WHEN 1270 THEN 680
+			
+			 WHEN 1280 THEN 690
+			
+			 WHEN 1290 THEN 690
+			
+			 WHEN 1300 THEN 700
+			
+			 WHEN 1310 THEN 700
+			
+			 WHEN 1320 THEN 700
+			
+			 WHEN 1330 THEN 710
+			
+			 WHEN 1340 THEN 710
+			
+			 WHEN 1350 THEN 710
+			
+			 WHEN 1360 THEN 720
+			
+			 WHEN 1370 THEN 720
+			
+			 WHEN 1380 THEN 730
+			
+			 WHEN 1390 THEN 730
+			
+			 WHEN 1400 THEN 730
+			
+			 WHEN 1410 THEN 740
+			
+			 WHEN 1420 THEN 740
+			
+			 WHEN 1430 THEN 740
+			
+			 WHEN 1440 THEN 750
+			
+			 WHEN 1450 THEN 750
+			
+			 WHEN 1460 THEN 750
+			
+			 WHEN 1470 THEN 760
+			
+			 WHEN 1480 THEN 760
+			
+			 WHEN 1490 THEN 760
+			
+			 WHEN 1500 THEN 770
+			
+			 WHEN 1510 THEN 770
+			
+			 WHEN 1520 THEN 770
+			
+			 WHEN 1530 THEN 780
+			
+			 WHEN 1540 THEN 780
+			
+			 WHEN 1550 THEN 780
+			
+			 WHEN 1560 THEN 790
+			
+			 WHEN 1570 THEN 790
+			
+			 WHEN 1580 THEN 800
+			
+			 WHEN 1590 THEN 800
+			
+			 WHEN 1600 THEN 800
+  		     ELSE .
+
+       END AS &new_varname
+FROM &table_name;
+quit;
+%mend;
+
+%let var_name=OLD_SAT;
+%let table_name=SAToldWCRtonewSATEBRW;
+%let new_varname=NEW_SAT;
+
+%old_sat_wr_to_new_ebrw(&var_name,&table_name,&new_varname)

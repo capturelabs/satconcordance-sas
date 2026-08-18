@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-18T23:05:00Z",
+  "_captured_run_id": "r_3f940fc4e1484bada116fdf1570d5641",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: DATA ACTtonewSAT1600",
+    "NOTE: Processing inline DATALINES (10 lines)",
+    "NOTE: Read 10 rows from DATALINES.",
+    "NOTE: Wrote ACTtonewSAT1600 (10 rows, 1 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_new_sat_math_to_old_sat_math",
+  "source_file": "SATconcordancemacros.sas",
+  "source_blob_sha": "132480aff831f75f821781b2750111f3762f4bff",
+  "source_commit": "607b9ede61f59f36900a77e627e06a5179ced9a4",
+  "notes": "new_sat_math_to_old_sat_math macro (new SAT Math -> old SAT Math). Self-contained block extracted verbatim from SATconcordancemacros.sas: the author's own inline DATALINES sample scores, the %macro definition, and the %let + macro-call exactly as written. No data substitution was needed -- ships unmodified except for the prepended options obs=100; autoexec."
+}

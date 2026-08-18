@@ -1,0 +1,156 @@
+data SATnewEBRWtoSAToldCRW;
+   infile datalines missover;
+   input NEW_SAT ;
+   datalines;
+12
+460
+350
+312
+354
+278
+240
+28
+42
+5
+;
+
+%Macro new_sat_ebrw_to_old_wr(var_name,table_name,new_varname);
+	proc sql;
+	SELECT &var_name,
+       CASE &var_name
+			WHEN . THEN .
+
+			WHEN 200 THEN 400
+
+			WHEN 210 THEN 410
+
+			WHEN 220 THEN 420
+
+			WHEN 230 THEN 430
+
+			WHEN 240 THEN 440
+
+			WHEN 250 THEN 440
+
+			WHEN 260 THEN 450
+
+			WHEN 270 THEN 460
+
+			WHEN 280 THEN 470
+
+			WHEN 290 THEN 480
+
+			WHEN 300 THEN 490
+
+			WHEN 310 THEN 500
+
+			WHEN 320 THEN 520
+
+			WHEN 330 THEN 550
+
+			WHEN 340 THEN 570
+
+			WHEN 350 THEN 600
+
+			WHEN 360 THEN 620
+
+			WHEN 370 THEN 640
+
+			WHEN 380 THEN 660
+
+			WHEN 390 THEN 690
+
+			WHEN 400 THEN 710
+
+			WHEN 410 THEN 730
+
+			WHEN 420 THEN 750
+
+			WHEN 430 THEN 770
+
+			WHEN 440 THEN 790
+
+			WHEN 450 THEN 800
+
+			WHEN 460 THEN 820
+
+			WHEN 470 THEN 840
+
+			WHEN 480 THEN 860
+
+			WHEN 490 THEN 880
+
+			WHEN 500 THEN 890
+
+			WHEN 510 THEN 910
+
+			WHEN 520 THEN 930
+
+			WHEN 530 THEN 950
+
+			WHEN 540 THEN 970
+
+			WHEN 550 THEN 990
+
+			WHEN 560 THEN 1010
+
+			WHEN 570 THEN 1020
+
+			WHEN 580 THEN 1040
+
+			WHEN 590 THEN 1060
+
+			WHEN 600 THEN 1080
+
+			WHEN 610 THEN 1100
+
+			WHEN 620 THEN 1120
+
+			WHEN 630 THEN 1150
+
+			WHEN 640 THEN 1170
+
+			WHEN 650 THEN 1190
+
+			WHEN 660 THEN 1210
+
+			WHEN 670 THEN 1240
+
+			WHEN 680 THEN 1260
+
+			WHEN 690 THEN 1290
+
+			WHEN 700 THEN 1310
+
+			WHEN 710 THEN 1340
+
+			WHEN 720 THEN 1370
+
+			WHEN 730 THEN 1390
+
+			WHEN 740 THEN 1420
+
+			WHEN 750 THEN 1450
+
+			WHEN 760 THEN 1480
+
+			WHEN 770 THEN 1510
+
+			WHEN 780 THEN 1540
+
+			WHEN 790 THEN 1560
+
+			WHEN 800 THEN 1590
+			ELSE .
+		END AS &new_varname
+FROM &table_name;
+quit;
+%mend;
+
+%let var_name=NEW_SAT;
+%let table_name=SATnewEBRWtoSAToldCRW;
+%let new_varname=OLD_SAT;
+
+%new_sat_ebrw_to_old_wr(&var_name,&table_name,&new_varname)
+
+
